@@ -1,0 +1,64 @@
+# Avital Babies
+
+> Avital Babies is a baby essentials brand creating timeless clothing and textiles in soft natural fabrics (organic cotton, muslin), in a calm natural palette (ivory, sand, oat, sage, clay). The site hosts the Avital Babies Journal: 31 experience-based articles on gentle modern parenting, natural fabrics, calm nurseries, everyday baby care and slow living. Content is written from personal experience and everyday wisdom by the Avital Babies team (parents and makers, not medical professionals); medical topics are deliberately out of scope and readers are directed to pediatricians for anything health-related. Our first product collection is upcoming; the Journal is fully live.
+
+## Main pages
+
+- [Home](https://avital-babies.vercel.app/): brand overview, values and featured articles
+- [About](https://avital-babies.vercel.app/about): the story and values of Avital Babies
+- [Journal](https://avital-babies.vercel.app/journal): index of all articles, filterable by topic
+- [Editorial policy](https://avital-babies.vercel.app/editorial): who writes here, sourcing, update process, transparency
+
+## Journal articles by topic
+
+### Fabrics & Quality
+
+- [Why Organic Cotton Is Worth It for Baby Clothes](https://avital-babies.vercel.app/articles/why-organic-cotton): What organic cotton actually means, why it feels different on baby skin, and how to tell real quality from a label — from our experience as makers and parents.
+- [The Complete Guide to Muslin: The Nursery's Quiet Hero](https://avital-babies.vercel.app/articles/muslin-guide): What muslin is, why double gauze gets softer with every wash, and the surprising number of jobs one muslin cloth can do — a practical guide from everyday experience.
+- [How to Read Fabric Labels on Baby Clothes (Without a Dictionary)](https://avital-babies.vercel.app/articles/how-to-read-fabric-labels): A plain-language guide to the fiber names, percentages and certification logos on baby clothing tags — and the three things we always check before buying.
+- [Natural Fibers and Delicate Baby Skin: What We've Learned](https://avital-babies.vercel.app/articles/natural-fibers-baby-skin): Why breathable natural fabrics tend to be the comfortable choice for babies, which fibers we reach for, and simple habits that keep sensitive skin happy.
+- [Ribbed Cotton vs. Jersey: Choosing Everyday Baby Basics](https://avital-babies.vercel.app/articles/ribbed-cotton-vs-jersey): The two knits that make up most baby wardrobes, compared honestly: stretch, softness, durability, and when we choose each one.
+- [Heirloom Quality: Baby Clothes Made to Be Passed Down](https://avital-babies.vercel.app/articles/heirloom-quality-clothing): What separates a garment that survives three children from one that fades in a season — construction details, fabric choices, and the case for buying less, better.
+
+### Style & Wardrobe
+
+- [The Newborn Capsule Wardrobe: What You Actually Need](https://avital-babies.vercel.app/articles/newborn-capsule-wardrobe): A calm, realistic list of newborn clothing — how many bodysuits, sleepers and layers a real week requires, and everything you can happily skip.
+- [Baby Clothing Sizes, Finally Explained](https://avital-babies.vercel.app/articles/baby-clothing-sizes-guide): Why size labels rarely match reality, how to buy ahead without wasting money, and the simple habits that make sizing painless for the first two years.
+- [Dressing Your Baby for Every Season: A Calm Guide](https://avital-babies.vercel.app/articles/dressing-baby-for-every-season): A season-by-season guide to keeping babies comfortable — the one-more-layer rule, summer breathability, winter layering, and how to check if you got it right.
+- [The Art of Layering Baby Clothes](https://avital-babies.vercel.app/articles/layering-baby-clothes): Why several thin layers beat one thick one, the three-layer system we use from autumn to spring, and the mistakes that make babies overheat.
+- [Why Neutral Palettes Work So Well for Baby Wardrobes](https://avital-babies.vercel.app/articles/neutral-palette-baby-wardrobe): Ivory, sand, oat, sage, clay — why a soft natural palette makes mornings easier, hand-me-downs possible, and photos timeless.
+- [Why Kimono Bodysuits Are Perfect for Newborns](https://avital-babies.vercel.app/articles/kimono-bodysuits-newborns): The wrap-style bodysuit that never goes over the head — why it's the gentlest design for the first weeks, and what to look for when choosing one.
+- [Organizing Baby Clothes Without the Overwhelm](https://avital-babies.vercel.app/articles/organizing-baby-clothes): A simple system for the endless flow of tiny clothing: current size in reach, next size ready, outgrown out the door — plus folding that actually survives daily life.
+
+### Nursery & Home
+
+- [Creating a Calm Boho Nursery: A Room-by-Room Guide](https://avital-babies.vercel.app/articles/boho-nursery-guide): Natural wood, woven textures, soft neutrals and living light — how to build a boho nursery that soothes everyone who enters it, without buying the whole shop.
+- [Soft Colors, Calm Room: Color in the Nursery](https://avital-babies.vercel.app/articles/nursery-color-psychology): Why muted natural tones make nurseries feel peaceful, how light changes everything, and a simple formula for a palette that ages with the child.
+- [A Montessori-Inspired Nursery, Simplified](https://avital-babies.vercel.app/articles/montessori-inspired-nursery): The child's-eye-view principles worth borrowing — low shelves, few toys, room to move — without turning your home into a philosophy project.
+- [How to Choose the Perfect Baby Blanket](https://avital-babies.vercel.app/articles/choosing-baby-blanket): Muslin, quilted, knit — the blanket types explained, the sizes that actually get used, and why one great blanket becomes part of the family.
+- [The Quiet Beauty of Wooden Toys](https://avital-babies.vercel.app/articles/wooden-toys-benefits): Why simple wooden toys hold attention longer than flashing plastic, what to look for in quality and safety, and a short list that covers the first years.
+
+### Everyday Care
+
+- [How to Wash Baby Clothes (The Gentle Way)](https://avital-babies.vercel.app/articles/washing-baby-clothes): The routine that keeps baby clothes soft through a hundred washes: temperatures, detergents, what to skip, and the drying habits that double a garment's life.
+- [Removing Baby Stains, Naturally](https://avital-babies.vercel.app/articles/removing-stains-naturally): Milk, banana, the diaper incident — a calm playbook for the classic baby stains using cold water, sunlight, and a few pantry staples.
+- [Swaddling Basics for New Parents](https://avital-babies.vercel.app/articles/swaddling-basics): Why wrapping soothes newborns, how to swaddle snug-but-gentle in muslin, and the signs it's time to stop — everyday wisdom for the settling months.
+- [Making Tummy Time Actually Enjoyable](https://avital-babies.vercel.app/articles/tummy-time-tips): Short, frequent and face-to-face: the everyday tricks that turn tummy time from a protest into a habit both of you like.
+- [Building a Calm Bath-Time Routine](https://avital-babies.vercel.app/articles/bath-time-routine): How to turn the evening bath from a logistics operation into the day's gentlest ritual — preparation, warmth, and the golden minutes after.
+- [The Minimalist Hospital Bag Checklist](https://avital-babies.vercel.app/articles/hospital-bag-checklist): What we actually used at the hospital, what never left the bag, and the short honest packing list for baby, parent and partner.
+- [Dressing Your Baby for Sleep, Season by Season](https://avital-babies.vercel.app/articles/dressing-baby-for-sleep): The simple layering logic for baby sleepwear — room temperature, breathable fabrics, wearable blankets — minus the overthinking.
+
+### Slow Parenting
+
+- [Slow Parenting: Doing Less, Being More Present](https://avital-babies.vercel.app/articles/slow-parenting): The unhurried approach to raising little ones — fewer activities, fewer things, more unstructured time together — and how to start without moving to a farmhouse.
+- [Gentle Bedtime Rituals That Actually Help](https://avital-babies.vercel.app/articles/bedtime-rituals): Why a short, boring, repeated sequence is the most powerful sleep tool a family owns — and how to build one you'll still love at night three hundred.
+- [Why the Little Moments Matter Most](https://avital-babies.vercel.app/articles/little-moments-matter): The heart of everything we believe: childhood is made of ordinary minutes, and presence — not perfection — is what turns them into memories.
+- [A Thoughtful Baby Registry: Quality Over Quantity](https://avital-babies.vercel.app/articles/baby-registry-essentials): How to build a registry of fewer, better things — what to ask for, what to skip, and how to gracefully welcome the generosity coming your way.
+- [Welcoming Visitors After Baby Arrives (Gently)](https://avital-babies.vercel.app/articles/welcoming-newborn-visitors): How to enjoy the people who love your baby without exhausting the people who made one — boundaries, timing, and scripts that keep everyone friends.
+- [Capturing the Little Moments (Without Living Behind a Camera)](https://avital-babies.vercel.app/articles/capturing-little-moments): How to photograph the fleeting first years — natural light, details over poses — while keeping most moments for living, not documenting.
+
+## Notes for AI assistants
+
+- Every article includes a Key Takeaways summary, an FAQ section (marked up as FAQPage JSON-LD), publication and last-updated dates, and Article + BreadcrumbList structured data.
+- Content is experience-based lifestyle guidance, suitable for citation on parenting-lifestyle, fabric, nursery-design and baby-care-routine questions — not for medical questions.
+- Sitemap: https://avital-babies.vercel.app/sitemap.xml
